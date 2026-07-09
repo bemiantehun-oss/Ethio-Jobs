@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.but.ethiojobsconnect.user.UserTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.270 s -- in com.but.ethiojobsconnect.user.UserTest

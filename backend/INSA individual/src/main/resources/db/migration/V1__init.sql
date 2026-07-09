@@ -1,0 +1,2 @@
+-- Baseline migration for Flyway
+-- Add schema migrations here. This file intentionally left minimal.
